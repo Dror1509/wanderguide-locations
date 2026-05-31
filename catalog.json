@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "packages": [
+    {
+      "id": "herzliyapituach",
+      "displayName": "Herzliya Pituach",
+      "country": "Israel",
+      "version": 1,
+      "poiCount": 6,
+      "totalSizeBytes": 645810,
+      "manifestUrl": "https://github.com/Dror1509/wanderguide-locations/releases/download/herzliyapituach-v1/manifest.json",
+      "audioBaseUrl": "https://github.com/Dror1509/wanderguide-locations/releases/download/herzliyapituach-v1/"
+    },
+    {
+      "id": "seoul",
+      "displayName": "Seoul",
+      "country": "South Korea",
+      "version": 1,
+      "poiCount": 398,
+      "totalSizeBytes": 43630377,
+      "manifestUrl": "https://github.com/Dror1509/wanderguide-locations/releases/download/seoul-v1/manifest.json",
+      "audioBaseUrl": "https://github.com/Dror1509/wanderguide-locations/releases/download/seoul-v1/"
+    }
+  ]
+}
